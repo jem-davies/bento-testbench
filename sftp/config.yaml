@@ -1,0 +1,12 @@
+input:
+  sftp:
+    address: 127.0.0.1:53113
+    paths: [data.csv]
+    # credentials:
+    #   username: foo
+    #   password: bar
+    scanner:
+      to_the_end: {}
+
+output:
+  stdout: {}
